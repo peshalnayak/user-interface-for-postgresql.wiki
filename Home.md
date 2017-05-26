@@ -10,12 +10,16 @@ _Only certain distances (e.g., 100 meters) and strokes (e.g., Butterfly) are use
  
 _In addition to the previous requirements, we also want to keep track of relay races (e.g., 4-by-100 meters Butterfly). Relay races consist of four equal-length segments, with four different swimmers of the same team. Some relays use the same stroke in all segments, while some use each of the four standard strokes. While it’s the overall relay time is what is important for the meet, we also want to record the individual swimmers’ times. Otherwise, relay races are like individual races. They have heats, and they count towards the overall winning team._
 
+***
+
 To do this we will follow the following steps:
 
 1. Represent the problem with a ER diagram.
 2. Determine appropriate tables the need to be declared for ER diagram implementation.
 3. Declare functions for table declaration 
 4. Write python code for user interface
+
+***
 
 There are two main files written:
 
